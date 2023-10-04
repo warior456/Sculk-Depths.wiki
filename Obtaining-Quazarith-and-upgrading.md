@@ -1,3 +1,5 @@
+# [THE WIKI MOVED TO: ](https://github.com/warior456/Sculk-Depths/wiki#the-wiki-moved-to-httpswarior456githubiosculk-depths)https://warior456.github.io/Sculk-Depths/
+
 # Generation
 * Quazarith can generate at y -192 or lower in a uniform distribution.
 * It only generates exposed to air in veins from 1-3.
